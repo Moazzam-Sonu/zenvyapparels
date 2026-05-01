@@ -12,7 +12,12 @@
 .gallery-carousel .gallery-carousel__label {
 	margin-bottom: 10px;
 	padding: 0 20px;
-	font-size: calc(var(--body-font-size) * 0.875);
+	font-family: var(--heading-font-family);
+	font-size: calc(var(--body-font-size) * 1);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+	color: var(--color-text-secondary);
 	word-break: break-word;
 }
 .gallery-carousel .gallery-carousel__heading {

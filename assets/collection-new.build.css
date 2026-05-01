@@ -5,8 +5,8 @@
 	opacity: 0;
 	width: calc(100% - 32px);
 	margin-bottom: 50px;
-	margin-left: auto;
-	margin-right: auto;
+	margin-left: 16px;
+	margin-right: 16px;
 	padding-top: 64%;
 	border-top-right-radius: 70px;
 	border-bottom-left-radius: 70px;
@@ -236,10 +236,10 @@ html.no-js .collection-new .collection__image-wrapper {
 }
 @media (min-width: 768px) {
 	.collection-new .collection__image-wrapper {
-		width: 100%;
+		width: auto;
 		margin-bottom: 80px;
-		margin-left: initial;
-		margin-right: initial;
+		margin-left: 16px;
+		margin-right: 16px;
 		padding-top: 58%;
 		border-top-right-radius: 186px;
 		border-bottom-left-radius: 186px;
@@ -312,6 +312,8 @@ html.no-js .collection-new .collection__image-wrapper {
 @media (min-width: 992px) {
 	.collection-new .collection__image-wrapper {
 		margin-bottom: 90px;
+		margin-left: 40px;
+		margin-right: 40px;
 		padding-top: 54%;
 		border-top-right-radius: 224px;
 		border-bottom-left-radius: 224px;
@@ -334,6 +336,8 @@ html.no-js .collection-new .collection__image-wrapper {
 }
 @media (min-width: 1200px) {
 	.collection-new .collection__image-wrapper {
+		margin-left: 60px;
+		margin-right: 60px;
 		margin-bottom: 100px;
 		padding-top: 50%;
 		border-top-right-radius: 262px;
@@ -421,6 +425,8 @@ html.no-js .collection-new .collection__image-wrapper {
 		max-width: 300px;
 	}
 	.collection-new .collection__image-wrapper {
+		margin-left: 80px;
+		margin-right: 80px;
 		padding-top: 46.875%;
 		border-top-right-radius: 300px;
 		border-bottom-left-radius: 300px;
@@ -441,6 +447,10 @@ html.no-js .collection-new .collection__image-wrapper {
 	}
 }
 @media (min-width: 1920px) {
+	.collection-new .collection__image-wrapper {
+		margin-left: 105px;
+		margin-right: 105px;
+	}
 	.collection-new .collection__header {
 		padding: 0 105px;
 	}

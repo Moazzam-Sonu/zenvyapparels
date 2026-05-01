@@ -17,6 +17,15 @@
 .collection-list-new .collection-list-new__header {
 	margin-bottom: 40px;
 }
+.collection-list-new .collection-list-new__label {
+	font-family: var(--heading-font-family);
+	font-size: calc(var(--body-font-size) * 1);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+	color: var(--color-text-secondary);
+	word-break: break-word;
+}
 .collection-list-new .collection-list-new__header.animated .collection-list-new__label.need-animate,
 .collection-list-new .collection-list-new__header.animated .collection-list-new__title.need-animate {
 	opacity: 1;
@@ -291,6 +300,14 @@ html.no-js .collection-list-new .collection-list-new__link-wrapper {
 	}
 	.collection-list-new.collection-list-new--container {
 		max-width: calc(var(--global-container-width) + 120px);
+	}
+	.collection-list-new .collection-list-new__row {
+		margin: 0 -8px;
+		row-gap: 26px;
+	}
+	.collection-list-new .collection-list-new__col {
+		width: 20%;
+		padding: 0 8px;
 	}
 	.collection-list-new .collection-list-new__card.collection-list-new__card--inside-the-image .collection-list-new__card-title.collection-list-new__card-title--landscape {
 		-webkit-line-clamp: 2;

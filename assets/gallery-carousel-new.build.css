@@ -9,9 +9,16 @@
 }
 .gallery-carousel-new .gallery-carousel-new__label {
 	margin-bottom: 5px;
+	font-family: var(--heading-font-family);
+	font-size: calc(var(--body-font-size) * 1);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+	color: var(--color-text-secondary);
+	word-break: break-word;
 }
 .gallery-carousel-new .gallery-carousel-new__label.subheading {
-	line-height: 0.8;
+	line-height: 1.2;
 }
 .gallery-carousel-new .gallery-carousel-new__label.need-animate,
 .gallery-carousel-new .gallery-carousel-new__heading.need-animate {

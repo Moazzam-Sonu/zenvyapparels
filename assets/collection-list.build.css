@@ -11,7 +11,12 @@
 }
 .collection-list .collection-list__label {
 	margin-bottom: 10px;
-	font-size: calc(var(--body-font-size) * 0.875);
+	font-family: var(--heading-font-family);
+	font-size: calc(var(--body-font-size) * 1);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+	color: var(--color-text-secondary);
 	word-break: break-word;
 }
 .collection-list .collection-list__slider {
@@ -152,5 +157,16 @@ html.no-js .collection-list .collection-list__link-wrapper {
 	}
 	.collection-list .collection-list__link-wrapper {
 		margin-top: 40px;
+	}
+}
+@media (min-width: 1200px) {
+	.collection-list .collection-list__row.swiper-wrapper {
+		margin: 0 -8px;
+		grid-row-gap: 26px;
+	}
+	.collection-list .collection-list__col {
+		width: 20%;
+		padding-left: 8px;
+		padding-right: 8px;
 	}
 }

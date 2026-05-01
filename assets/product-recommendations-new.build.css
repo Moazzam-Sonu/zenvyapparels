@@ -22,6 +22,9 @@
 	flex-direction: column;
 	gap: 4px;
 }
+.product-recommendations-new .product-recommendations__subheading {
+	font-family: var(--heading-font-family);
+}
 .product-recommendations-new .product-recommendations__heading {
 	display: none;
 }
