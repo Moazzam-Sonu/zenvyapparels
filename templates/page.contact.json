@@ -1,0 +1,100 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+	"sections": {
+		"contact-page-template": {
+			"type": "contact-page-template",
+			"settings": {
+				"label": "Find your answer",
+				"info_heading": "Our managers will contact you soon",
+				"address_heading": "Company Address:",
+				"address_text": "<p>Street. City, ZIP/Postal Country</p>",
+				"phone_heading": "Phone:",
+				"phone_text": "<p><a href=\"tel:+1 (727) 675 87 22\" title=\"tel:+1 (727) 675 87 22\">+1 (727) 675 87 22</a></p>",
+				"email_heading": "Email:",
+				"email_text": "<p><a href=\"mailto:email@email.com\" title=\"mailto:email@email.com\">email@email.com</a></p>",
+				"social_heading": "",
+				"show_social": true,
+				"map_api_key": "",
+				"map_query": "Eiffel+Tower,Paris+France",
+				"map_url": "",
+				"form_heading": "Ask your question",
+				"name_placeholder": "Your name...",
+				"email_placeholder": "Your email...",
+				"message_placeholder": "Your message...",
+				"submit_label": "Send",
+				"offset_top_desktop": 60,
+				"offset_bottom_desktop": 60,
+				"offset_top_mobile": 30,
+				"offset_bottom_mobile": 30
+			}
+		},
+		"banner": {
+			"type": "banner",
+			"blocks": {
+				"full_width": {
+					"type": "full_width",
+					"settings": {
+						"desktop_image_height": "600px",
+						"mobile_image_height": "350px",
+						"media_type": "image",
+						"button_text": "",
+						"button_url": "/",
+						"button_aria": "Button label",
+						"make_link_full_media": false,
+						"overlay_opacity": 6,
+						"overlay_color": "#000000",
+						"image_border_width": 0,
+						"image_border_indent_desktop": 10,
+						"image_border_indent_mobile": 10,
+						"enable_lazy_load": true,
+						"content_alignment": "center",
+						"content_alignment_mobile": "center",
+						"block_alignment": "center"
+					}
+				}
+			},
+			"block_order": [
+				"full_width"
+			],
+			"settings": {
+				"section_background": "#222222",
+				"label_color": "#ffffff",
+				"heading_color": "#ffffff",
+				"text_color": "#ffffff",
+				"link_color": "#d33636",
+				"button_background": "#ffffff",
+				"button_color": "#000000",
+				"button_border": "#ffffff",
+				"button_background_hover": "#000000",
+				"button_color_hover": "#ffffff",
+				"button_border_hover": "#ffffff",
+				"image_border_color": "#ffffff",
+				"button_circle_text_color": "#f9f5f0",
+				"button_circle_background_color": "rgba(0,0,0,0)",
+				"button_circle_border_color": "#f9f5f0",
+				"button_circle_outer_border_color": "#8b8885",
+				"button_circle_text_color_hover": "#2c2a28",
+				"button_circle_background_color_hover": "#eab88c",
+				"button_circle_border_color_hover": "#eab88c",
+				"button_circle_outer_border_color_hover": "#8b8885",
+				"full_width": false,
+				"offset_top_desktop": 0,
+				"offset_bottom_desktop": 40,
+				"offset_top_mobile": 0,
+				"offset_bottom_mobile": 40
+			}
+		}
+	},
+	"order": [
+		"contact-page-template",
+		"banner"
+	]
+}

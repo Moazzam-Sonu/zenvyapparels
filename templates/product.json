@@ -1,0 +1,306 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-template": {
+      "type": "product-template",
+      "blocks": {
+        "badges": {
+          "type": "badges",
+          "settings": {
+            "is_sale_label_enabled": false,
+            "color_sale_label": "#ffffff",
+            "color_sale_label_background": "#cc0000",
+            "color_label_sale_opacity": 100
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        },
+        "sku_reviews": {
+          "type": "sku_reviews",
+          "settings": {
+            "show_sku": true,
+            "sku_text": "Art: %SKU%"
+          }
+        },
+        "inventory_status": {
+          "type": "inventory_status",
+          "settings": {
+            "inv_low_stock_text": "Low stock",
+            "inv_high_stock_text": "In stock, ready to ship",
+            "low_stock_threshold": 10,
+            "show_inventory_quantity": true,
+            "text_color": "#2c2a28",
+            "low_stock_color": "#f5b231",
+            "high_stock_color": "#81b154",
+            "show_background": true,
+            "background_color": "#ede9e2",
+            "background_opacity": 35
+          }
+        },
+        "options": {
+          "type": "options",
+          "settings": {
+            "show_labels": true,
+            "show_size_guide": true,
+            "variant_picker": "radio",
+            "size_guide_option_name": "Size",
+            "size_guide_tab_general_name": "Dimensions",
+            "size_guide_tab_model_name": "Parameters of the model in the photo",
+            "size_guide_title": "Size guide",
+            "size_guide_icon": "shopify://shop_images/Size_Chart_31b53d85-3f86-49a7-a68a-5149d29989c9.jpg",
+            "size_guide_text": "Size Guide"
+          }
+        },
+        "countdown_timer": {
+          "type": "countdown_timer",
+          "disabled": true,
+          "settings": {
+            "text": "Sale ends in:",
+            "text_color": "#000000",
+            "timer_text_color": "#ffffff",
+            "timer_background_color": "#5c5c5c"
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "show_label": true
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_field_JKBgFQ": {
+          "type": "custom_field",
+          "disabled": true,
+          "settings": {
+            "field_label": "Comment to order",
+            "required_text": "I agree"
+          }
+        },
+        "add_to_cart": {
+          "type": "add_to_cart",
+          "settings": {
+            "button_type": "secondary",
+            "show_additional_buttons": true,
+            "show_enabled_payment_types": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "product_combination": {
+          "type": "product_combination",
+          "settings": {
+            "option_name": "Similar products",
+            "option_value_metafield": "",
+            "product_list": []
+          }
+        },
+        "gift_wrap_product": {
+          "type": "gift_wrap_product",
+          "settings": {}
+        },
+        "ask_question": {
+          "type": "ask_question",
+          "settings": {
+            "button_label": "Ask a question",
+            "heading": "Have a question?",
+            "email_placeholder": "Email*",
+            "name_placeholder": "Name*",
+            "phone_placeholder": "Phone",
+            "product_url": "Reference URL*",
+            "message_placeholder": "Write message*",
+            "success_message": "Email has been successfully sent",
+            "submit_button_label": "Submit"
+          }
+        },
+        "pickup_availability": {
+          "type": "pickup_availability",
+          "settings": {}
+        },
+        "drawers": {
+          "type": "drawers",
+          "settings": {
+            "show_description": true,
+            "description_toggle_text": "DESCRIPTION",
+            "description_drawer_title": "Description",
+            "shipping_and_returns": "",
+            "shipping_and_returns_toggle_text": "SHIPPING & RETURNS",
+            "shipping_and_returns_drawer_title": "Shipping and returns",
+            "custom_drawer_title_1": "Drawer heading",
+            "custom_drawer_text_1": ""
+          }
+        },
+        "complementary": {
+          "type": "complementary",
+          "settings": {
+            "heading": "Pairs well with:"
+          }
+        }
+      },
+      "block_order": [
+        "badges",
+        "title",
+        "description",
+        "sku_reviews",
+        "inventory_status",
+        "options",
+        "countdown_timer",
+        "quantity",
+        "price",
+        "custom_field_JKBgFQ",
+        "add_to_cart",
+        "product_combination",
+        "gift_wrap_product",
+        "ask_question",
+        "pickup_availability",
+        "drawers",
+        "complementary"
+      ],
+      "settings": {
+        "is_lazy": true,
+        "is_zoom_enabled": true,
+        "show_borders": false,
+        "show_arrows_mobile": false,
+        "media_layout": "carousel",
+        "thumbnails_position": "bottom",
+        "show_thumbnails_mobile": false,
+        "media_height": "full_size",
+        "stacked_smooth_scroll": true,
+        "is_enable_media_scroller": false,
+        "show_taxes_included": true,
+        "show_pay_installments": true,
+        "show_share_buttons": true,
+        "show_sticky_add_to_cart": false,
+        "border_color": "#e6e6e6",
+        "ui_button_color": "#000000",
+        "ui_button_background_color": "#ffffff",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "reviews": {
+      "type": "reviews",
+      "blocks": {
+        "review_NYtNmj": {
+          "type": "review",
+          "settings": {
+            "review_text": "As the fashion world gears up for the upcoming fall season, designers are unveiling a stunning array of trends that promise to redefine wardrobes worldwide. From Paris to New York, the latest collections showcase a blend of nostalgic classics.",
+            "review_author_name": "Yuliya Kohls",
+            "review_additional_info": "Verified buyer",
+            "product": "",
+            "image_link_label": "Shop now"
+          }
+        },
+        "review_FBWGzq": {
+          "type": "review",
+          "settings": {
+            "review_text": "Elegant and high-quality pieces!\nI recently purchased a dress from The Lace, and I’m absolutely in love with it! The fabric feels luxurious, and the craftsmanship is impeccable. It fits perfectly and makes me feel so confident. I’ll definitely be shopping here again!",
+            "review_author_name": "Sophie Müller",
+            "review_additional_info": "Verified buyer",
+            "product": "",
+            "image_link_label": "Shop now"
+          }
+        },
+        "review_rWdGGD": {
+          "type": "review",
+          "settings": {
+            "review_text": "I was surprised by how amazing the quality is for such a reasonable price. The design is chic, and the material is soft and durable. It’s clear that The Lace puts a lot of care into their products. Highly recommend to anyone looking for stylish and well-made clothing!",
+            "review_author_name": "Luca Moretti",
+            "review_additional_info": "Verified buyer",
+            "product": "",
+            "image_link_label": "Shop now"
+          }
+        }
+      },
+      "block_order": [
+        "review_NYtNmj",
+        "review_FBWGzq",
+        "review_rWdGGD"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Testimonials",
+        "label": "",
+        "enable_autoplay": false,
+        "autoplay_speed": 3,
+        "layout": "text_with_product",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40,
+        "product_info_text_color": "#000000",
+        "product_info_background_color": "#ffffff",
+        "image_link_label_color": "#ffffff"
+      }
+    },
+    "images-row": {
+      "type": "images-row",
+      "blocks": {
+        "row_image_xWnhjR": {
+          "type": "row_image",
+          "settings": {}
+        },
+        "row_image_BmzaFw": {
+          "type": "row_image",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "row_image_xWnhjR",
+        "row_image_BmzaFw"
+      ],
+      "settings": {
+        "is_lazy": true,
+        "full_width": true,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "subheading": "Product recommendations",
+        "enable_shopify_recommendations": true,
+        "collection": "",
+        "heading": "Recommendations",
+        "products_to_show": 4,
+        "show_recently_viewed": true,
+        "recently_viewed_label": "Recently viewed",
+        "recently_viewed_limit": 4,
+        "layout": "main",
+        "enable_cards_indent": false,
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "product-template",
+    "reviews",
+    "images-row",
+    "product-recommendations"
+  ]
+}

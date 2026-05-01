@@ -1,0 +1,217 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "settings": {
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "show_announcement_bar": true,
+        "layout": "simple_text",
+        "background_image_type": "repeat",
+        "show_bottom_border": true,
+        "show_socials": false,
+        "additional_menu": "",
+        "text_content_desktop": "<p>GET EXTRA 5% OFF ON YOUR FIRST ORDER USE CODE: Welcome-5</p>",
+        "text_content_mobile": "<p>GET EXTRA 5% OFF ON YOUR FIRST ORDER USE CODE: Welcome-5</p>",
+        "text_desktop": "NEW ARRIVALS SALE!",
+        "text_mobile": "",
+        "timer_year": 2026,
+        "timer_month": "0",
+        "timer_day": "1",
+        "timer_hour": "0",
+        "timer_timezone": "+0",
+        "button_text": "Shop now",
+        "button_link": "/",
+        "background_color": "#2c2a28",
+        "background_overlay": "",
+        "border_bottom_color": "#e6e6e6",
+        "text_color": "#ffffff",
+        "link_color": "#ffffff",
+        "button_color": "#ffffff",
+        "button_background": "#000000",
+        "button_border": "#000000",
+        "button_cross_color": "#ffffff",
+        "button_color_hover": "#ffffff",
+        "button_background_hover": "#757575",
+        "button_border_hover": "#757575",
+        "button_cross_hover": "#757575",
+        "social_icon_color": "#000000",
+        "social_icon_color_hover": "#727272"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "megamenu_wX8E9F": {
+          "type": "megamenu",
+          "settings": {
+            "menu_handle": "",
+            "menu_type": "tabs",
+            "badge_text": "",
+            "badge_text_color": "#ffffff",
+            "badge_background_color": "#cc0000",
+            "label": "",
+            "heading": "",
+            "link": "",
+            "link_label": "Link label",
+            "media_rounded_corners": false,
+            "product1": "",
+            "label2": "",
+            "heading2": "",
+            "link2": "",
+            "link_label2": "Link label",
+            "media_rounded_corners2": true,
+            "product2": ""
+          }
+        },
+        "megamenu_half_to_half_r8CGmA": {
+          "type": "megamenu-half-to-half",
+          "settings": {
+            "menu_handle": "",
+            "badge_text": "",
+            "badge_text_color": "#ffffff",
+            "badge_background_color": "#cc0000",
+            "heading": "Find us easily",
+            "subheading": "Our information",
+            "short_text": "Founded in 2012, Passion has redefined the classic rubber raincoat, becoming a prominent global brand in rainwear.",
+            "button_label1": "Contact Us",
+            "button_link1": "/",
+            "button1_style": "primary",
+            "button_label2": "About us",
+            "button_link2": "/",
+            "button2_style": "secondary",
+            "show_shadow": false,
+            "shadow_color": "",
+            "shadow_color_mobile": "",
+            "image_link": ""
+          }
+        },
+        "megamenu_images_UNxB6e": {
+          "type": "megamenu-images",
+          "settings": {
+            "menu_handle": "",
+            "badge_text": "",
+            "badge_text_color": "#ffffff",
+            "badge_background_color": "#cc0000",
+            "label": "Check Out",
+            "heading": "New popular brands",
+            "link": "/",
+            "link_label": "Show All",
+            "media_rounded_corners": false,
+            "product1": "",
+            "label2": "Label",
+            "heading2": "Heading",
+            "link2": "/",
+            "link_label2": "Shop",
+            "media_rounded_corners2": true,
+            "product2": "",
+            "label3": "Label",
+            "heading3": "Heading",
+            "link3": "/",
+            "link_label3": "Link label",
+            "media_rounded_corners3": false,
+            "product3": "",
+            "label4": "Label",
+            "heading4": "Heading",
+            "link4": "/",
+            "link_label4": "Link label",
+            "media_rounded_corners4": false,
+            "product4": ""
+          }
+        }
+      },
+      "block_order": [
+        "megamenu_wX8E9F",
+        "megamenu_half_to_half_r8CGmA",
+        "megamenu_images_UNxB6e"
+      ],
+      "settings": {
+        "header_type": "sticky_hide",
+        "enable_transparent_header_homepage": false,
+        "enable_transparent_header_collection": false,
+        "enable_transparent_header_mobile": false,
+        "keep_transparent_header_on_hover": true,
+        "enable_bottom_border": true,
+        "enable_mega_menu_borders": true,
+        "is_show_box_shadow": false,
+        "is_show_language_selector": true,
+        "is_show_country_selector": true,
+        "logo": "shopify://shop_images/Website_logo_c62bce06-ee6c-439e-a3c4-319bd549413a.png",
+        "logo_width": 60,
+        "logo_position": "left",
+        "menu": "main-menu",
+        "menu_type_desktop": "both",
+        "open_menu_type": "hover",
+        "make_first_lvl_clickable": false,
+        "header_bg": "#fcf8f4",
+        "mobile_menu_bg": "#ffffff",
+        "text_color": "#000000",
+        "text_color_secondary": "#000000",
+        "text_color_transparent": "#ffffff",
+        "icon_color": "#000000",
+        "icon_color_hover": "#000000",
+        "icon_color_transparent": "#ffffff",
+        "count_text_color": "#ffffff",
+        "count_text_color_transparent": "#000000",
+        "count_text_bg": "#000000",
+        "count_text_bg_transparent": "#ffffff",
+        "border_color": "#f1f1f1",
+        "megamenu_image_text": "#ffffff",
+        "megamenu_image_link_label": "#2c2a28",
+        "megamenu_image_link_label_background": "#eab88c",
+        "megamenu_overlay_color": "",
+        "megamenu_gradient_color": "#2c2a28"
+      }
+    },
+    "cart-drawer": {
+      "type": "cart-drawer",
+      "blocks": {
+        "items": {
+          "type": "items",
+          "settings": {}
+        },
+        "upsell": {
+          "type": "upsell",
+          "settings": {
+            "heading": "You might also like",
+            "product_list": []
+          }
+        },
+        "selling": {
+          "type": "shipping",
+          "settings": {
+            "amount": 100,
+            "message": "You are only {amount} away from free shipping",
+            "congratulatory_message": "You got free shipping"
+          }
+        }
+      },
+      "block_order": [
+        "items",
+        "upsell",
+        "selling"
+      ],
+      "settings": {
+        "heading": "Your cart",
+        "show_cart_items_count": true,
+        "show_gift_wrap_button": true
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "cart-drawer"
+  ]
+}

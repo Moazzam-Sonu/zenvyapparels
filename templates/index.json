@@ -1,0 +1,923 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "three_col_cMVhw8": {
+          "type": "three_col",
+          "disabled": true,
+          "settings": {
+            "autoplay": "autoplay",
+            "media_type_col_1": "image",
+            "image_desktop_col_1": "shopify://shop_images/Elegant_woman_with_vintage_telephone.png",
+            "video_url_desktop_col_1": "",
+            "video_url_mobile_col_1": "",
+            "label": "Our unique Charlet collection",
+            "heading": "Welcome to the world of elegance",
+            "description": "<p>Founded in 2012, Passion has redefined the classic rubber raincoat, becoming a prominent global brand in rainwear.</p>",
+            "button_text": "Learn More",
+            "button_aria_label": "",
+            "button_link": "/",
+            "open_in_new_tab": false,
+            "make_link_full_slide": false,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "media_type_col_3": "image",
+            "video_url_desktop_col_3": "",
+            "video_url_mobile_col_3": "",
+            "background_color": "rgba(0,0,0,0)",
+            "label_color": "#000000",
+            "heading_color": "#000000",
+            "description_color": "#000000",
+            "button_text_color": "#2c2a28",
+            "button_background_color": "rgba(0,0,0,0)",
+            "button_border_color": "#2c2a28",
+            "button_text_color_hover": "#2c2a28",
+            "button_background_color_hover": "#eab88c",
+            "button_border_color_hover": "#949494",
+            "second_button_text_color": "#000000",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image-1": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/good-things-take-time.png",
+            "label": "",
+            "heading": "SUMMER COLLECTION",
+            "description": "<h3>STEP INTO OUR SUMMER EDITS</h3><h3>UPTO 50% OFF</h3>",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "/",
+            "open_in_new_tab": false,
+            "make_link_full_slide": false,
+            "second_button_text": "Explore More",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "center",
+            "content_alignment": "slideshow__slide-content--left",
+            "background_color": "#757575",
+            "background_content": "",
+            "label_color": "#ffffff",
+            "heading_color": "#000000",
+            "description_color": "#000000",
+            "button_text_color": "#ffffff",
+            "button_background_color": "rgba(0,0,0,0)",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#d29e72",
+            "button_border_color_hover": "#d29e72",
+            "second_button_text_color": "#ffffff",
+            "second_button_background_color": "#000000",
+            "second_button_border_color": "#000000",
+            "second_button_text_color_hover": "#000000",
+            "second_button_background_color_hover": "#ffffff",
+            "second_button_border_color_hover": "#000000",
+            "overlay_color": "linear-gradient(90deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.25) 99%)"
+          }
+        }
+      },
+      "block_order": [
+        "three_col_cMVhw8",
+        "image-1"
+      ],
+      "settings": {
+        "desktop_slide_per_view": "1",
+        "height_desktop": 80,
+        "height_mobile": 100,
+        "subtract_header_height": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40,
+        "show_arrows": true,
+        "show_pagination": false,
+        "show_progress_bar": true,
+        "enable_loop": true,
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "animation_speed": 1.2,
+        "animation_type": "slide",
+        "enable_lazy_load": true,
+        "background_color": "#fffaf5",
+        "progress_bar_color": "#ffffff",
+        "arrows_color": "#949494",
+        "pagination_color": "#2c2a28",
+        "play_color": "#2c2a28",
+        "play_background_color": "#f9f9f9",
+        "play_hover_color": "#f9f9f9",
+        "play_background_hover_color": "#2c2a28"
+      }
+    },
+    "collection_list": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_2": {
+          "type": "collection",
+          "name": "Best Seller",
+          "settings": {
+            "collection": "featured-collection",
+            "image": "shopify://shop_images/Exp_Green_4_347e2dc2-0700-4f35-a304-9b6d09bf0d3b.jpg"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "name": "Sale",
+          "settings": {
+            "collection": "sale-items",
+            "image": "shopify://shop_images/Blue_1_999e4f69-5b0c-4e71-b118-c22693b099e4.jpg"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "name": "3 Piece",
+          "settings": {
+            "collection": "3-pieces",
+            "image": "shopify://shop_images/Orange_4_2bb0cb7f-89f0-4d68-9342-5e087f278276.jpg"
+          }
+        },
+        "collection_6CCqNR": {
+          "type": "collection",
+          "name": "2 Piece",
+          "settings": {
+            "collection": "2-pieces-stitched"
+          }
+        }
+      },
+      "block_order": [
+        "collection_2",
+        "collection_3",
+        "collection_4",
+        "collection_6CCqNR"
+      ],
+      "settings": {
+        "label": "Popular collections",
+        "heading": "Shop By Categories",
+        "link_url": "",
+        "link_text": "",
+        "link_aria_label_text": "",
+        "text_alignment": "center",
+        "button_style": "primary",
+        "aspect_ratio": "portrait",
+        "text_position": "under_the_image",
+        "image_crop": "top",
+        "show_products_count": false,
+        "color_overlay": "#2c2a28",
+        "inside_the_image_text": "#f7f2ec",
+        "inside_the_image_text_hover": "#ffffff",
+        "full_width": true,
+        "offset_top_desktop": 10,
+        "offset_bottom_desktop": 30,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "gallery_carousel": {
+      "type": "gallery-carousel",
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Beige-Doted-2.jpg",
+            "link": "shopify://products/beige-dotted-texture-embroidered-lawn-3-piece-suit"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/P9.webp",
+            "link": "shopify://products/pastel-green-embroidered-3-piece-lawn-suit"
+          }
+        },
+        "slide_3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/d3umrvoa5v4vcocihhuv.webp",
+            "link": "shopify://products/pink-embroidered-lawn-suit-3-piece"
+          }
+        },
+        "slide_4": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Purple-Doted-1.jpg",
+            "link": "shopify://products/light-purple-lawn-3-piece-suit"
+          }
+        },
+        "slide_5": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Orange-2.jpg",
+            "link": "shopify://products/burnt-orange-embroidered-lawn-suit-3-piece"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3",
+        "slide_4",
+        "slide_5"
+      ],
+      "settings": {
+        "label": "Popular lookbooks",
+        "heading": "Check Our Latest",
+        "image_aspect_ratio": "portrait",
+        "image_crop": "center",
+        "enable_arrows": true,
+        "enable_autoplay": true,
+        "autoplay_speed": 3,
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 14,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "trends_products": {
+      "type": "trends-products",
+      "blocks": {
+        "product_1": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Pink_4_61cd1bc9-4e9e-4960-a1a9-b6dcf0d1e5ed.jpg",
+            "product_1": "pink-embroidered-lawn-suit-3-piece",
+            "product_image_1": "shopify://shop_images/d3umrvoa5v4vcocihhuv.webp",
+            "horizontal_position_1": 65,
+            "vertical_position_1": 25,
+            "product_2": "",
+            "horizontal_position_2": 53,
+            "vertical_position_2": 42,
+            "product_3": "",
+            "horizontal_position_3": 33,
+            "vertical_position_3": 75
+          }
+        },
+        "product_2": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Beige_3.jpg",
+            "product_1": "beige-embroidered-3-piece-suit",
+            "product_image_1": "shopify://shop_images/p2_1.webp",
+            "horizontal_position_1": 61,
+            "vertical_position_1": 20,
+            "product_2": "beige-dotted-texture-embroidered-lawn-3-piece-suit",
+            "product_image_2": "shopify://shop_images/Beige-Doted-2.jpg",
+            "horizontal_position_2": 50,
+            "vertical_position_2": 42,
+            "product_3": "",
+            "horizontal_position_3": 75,
+            "vertical_position_3": 75
+          }
+        },
+        "product_3": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Exp_Green_4_347e2dc2-0700-4f35-a304-9b6d09bf0d3b.jpg",
+            "product_1": "pastel-green-embroidered-3-piece-lawn-suit",
+            "product_image_1": "shopify://shop_images/Pistachio-Green-2.jpg",
+            "horizontal_position_1": 49,
+            "vertical_position_1": 44,
+            "product_2": "",
+            "horizontal_position_2": 26,
+            "vertical_position_2": 60,
+            "product_3": "",
+            "horizontal_position_3": 75,
+            "vertical_position_3": 87
+          }
+        }
+      },
+      "block_order": [
+        "product_1",
+        "product_2",
+        "product_3"
+      ],
+      "settings": {
+        "label": "",
+        "title": "Featured",
+        "show_one_open": true,
+        "aspect_ratio": "portrait",
+        "hotspot_background": "#f9f5f0",
+        "hotspot_color": "#2c2a28",
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "banner": {
+      "type": "banner",
+      "blocks": {
+        "countdown_timer": {
+          "type": "countdown_timer",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "Something special for you",
+            "heading": "Feel your inner beauty with our sales",
+            "text": "",
+            "button_text": "Go with us",
+            "button_url": "/",
+            "button_aria": "Go with us",
+            "make_link_full_media": false,
+            "overlay_opacity": 80,
+            "overlay_color": "#000000",
+            "image_border_width": 0,
+            "image_border_indent_desktop": 10,
+            "image_border_indent_mobile": 10,
+            "enable_lazy_load": true,
+            "timer_year": 2026,
+            "timer_month": "0",
+            "timer_day": "1",
+            "timer_hour": "0",
+            "timer_timezone": "+0",
+            "timer_cell_background_color": "#ffffff",
+            "timer_cell_color": "#2c2a28",
+            "timer_label_color": "#ffffff",
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "countdown_timer"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_background": "#222222",
+        "label_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "image_border_color": "#ffffff",
+        "button_circle_text_color": "#f9f5f0",
+        "button_circle_background_color": "rgba(0,0,0,0)",
+        "button_circle_border_color": "#f9f5f0",
+        "button_circle_outer_border_color": "#8b8885",
+        "button_circle_text_color_hover": "#2c2a28",
+        "button_circle_background_color_hover": "#eab88c",
+        "button_circle_border_color_hover": "#eab88c",
+        "button_circle_outer_border_color_hover": "#8b8885",
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "products_bundle": {
+      "type": "products-bundle",
+      "disabled": true,
+      "settings": {
+        "label": "Benefit from buying together",
+        "heading": "Select and save",
+        "subheading": "<p>Select 3 products and get 25% discount</p>",
+        "product_list": [],
+        "button_label": "Add to cart",
+        "button_disabled_label": "Choose products",
+        "button_type": "secondary",
+        "show_total": true,
+        "border_color": "#e6e6e6",
+        "checkbox_color": "#000000",
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "cards_grid": {
+      "type": "cards-grid",
+      "blocks": {
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "title": "Cozy and Warm",
+            "text": "<p>Against a snowy landscape, a model stands in a stylish winter jacket with a hat.</p>",
+            "link_url": "/"
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "title": "Chic and Style",
+            "text": "<p>Against an autumn park backdrop, a model stands in an elegant coat with an umbrella and handbag, accentuating a stylish fall look , showcasing a dynamic and comfortable outfit.</p>",
+            "link_url": "/"
+          }
+        },
+        "card_3": {
+          "type": "card",
+          "settings": {
+            "title": "Cozy and Warm",
+            "text": "<p>Against a snowy landscape, a model stands in a stylish winter jacket with a hat.</p>",
+            "link_url": "/"
+          }
+        },
+        "card_4": {
+          "type": "card",
+          "settings": {
+            "title": "Cozy and Warm",
+            "text": "<p>Against a snowy landscape, a model stands in a stylish winter jacket with a hat.</p>",
+            "link_url": "/"
+          }
+        }
+      },
+      "block_order": [
+        "card_1",
+        "card_2",
+        "card_3",
+        "card_4"
+      ],
+      "disabled": true,
+      "settings": {
+        "subtitle": "Find your style",
+        "title": "Popular styles",
+        "text": "<p>Check our popular Summer 2024 linen styles.</p>",
+        "cards_per_row": "4",
+        "aspect_ratio": "square",
+        "center_cards_on_desktop": false,
+        "full_width": false,
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "product_banner": {
+      "type": "product-banner",
+      "blocks": {
+        "product_1": {
+          "type": "product",
+          "settings": {
+            "product": ""
+          }
+        },
+        "product_2": {
+          "type": "product",
+          "settings": {
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_1",
+        "product_2"
+      ],
+      "disabled": true,
+      "settings": {
+        "label": "Actual Clothes",
+        "heading": "Check our popular trends to wear it",
+        "text": "Explore our latest collection of women's clothing at our online store. Discover trendy and timeless pieces that effortlessly elevate your wardrobe. From chic dresses to versatile basics, find your style essentials with us!",
+        "button_label": "Learn More",
+        "button_link": "/",
+        "button_style": "circle",
+        "is_lazy": false,
+        "overlay_opacity": 30,
+        "arrows_color_background": "#ffffff",
+        "arrows_color": "#ffffff",
+        "pagination_color": "#8b8885",
+        "pagination_active_color": "#d2d2d2",
+        "label_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "section_background": "",
+        "button_text_color": "#f9f5f0",
+        "button_background_color": "rgba(0,0,0,0)",
+        "button_border_color": "#f9f5f0",
+        "button_outer_border_color": "#8b8885",
+        "button_text_color_hover": "#2c2a28",
+        "button_background_color_hover": "#eab88c",
+        "button_border_color_hover": "#eab88c",
+        "button_outer_border_color_hover": "#8b8885",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "image_with_text": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "image_position": "right",
+        "text_alignment": "left",
+        "heading": "Find your best look",
+        "subheading": "Popular lookbooks",
+        "text_content": "<p>At FashionHub, we believe that fashion is more than just clothing; it’s a form of self-expression. Our curated selection of apparel reflects the latest trends while offering timeless classics, ensuring there’s something for every taste and preference.Whether you’re searching for the perfect outfit for a special occasion or updating your everyday essentials, our intuitive platform makes shopping a breeze.</p>",
+        "button_label": "Learn More",
+        "button_aria_label": "Learn More",
+        "button_url": "/",
+        "button_style": "circle",
+        "is_show_border_top": false,
+        "is_show_border_bottom": false,
+        "border_color": "#e6e6e6",
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "pricing_table": {
+      "type": "pricing-table",
+      "blocks": {
+        "product_A8PRzF": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "label": "Most popular",
+            "heading": "Woman’s Brown Trench",
+            "text": "<ul><li>Cotton soft material</li><li>All seasons trend</li><li>High score</li><li>Stylish buttons</li><li>Popular item</li></ul>",
+            "button_text": "Learn more",
+            "label_background_color": "#000000",
+            "label_text_color": "#ffffff"
+          }
+        },
+        "product_A8GjgW": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "label": "Most popular",
+            "heading": "Woman’s White Sweater",
+            "text": "<ul><li>Cotton soft material</li><li>All seasons trend</li><li>Popular item</li><li>Stylish buttons</li><li>High score</li></ul>",
+            "button_text": "Learn more",
+            "label_background_color": "#000000",
+            "label_text_color": "#ffffff"
+          }
+        },
+        "product_t3aDM7": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "label": "Most popular",
+            "heading": "Jersey top in cream",
+            "text": "<ul><li>High score</li><li>Stylish buttons</li><li>Popular item</li><li>All seasons trend</li><li>Cotton soft material</li></ul>",
+            "button_text": "Learn more",
+            "label_background_color": "#000000",
+            "label_text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "product_A8PRzF",
+        "product_A8GjgW",
+        "product_t3aDM7"
+      ],
+      "disabled": true,
+      "settings": {
+        "label": "Best prices here",
+        "heading": "Pricing table",
+        "image_aspect": "portrait",
+        "image_crop": "center",
+        "card_background_color": "#ffffff",
+        "card_border_color": "#d2d2d2",
+        "text_color": "#000000",
+        "sale_price_color": "#f56767",
+        "option_background_color": "#ffdfbe",
+        "button_label_color": "#000000",
+        "button_background_color": "#ffffff",
+        "button_border_color": "#000000",
+        "button_label_hover_color": "#737373",
+        "button_background_hover_color": "#f1f1f1",
+        "button_border_hover_color": "#000000",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "product_tabs": {
+      "type": "product-tabs",
+      "blocks": {
+        "tab_4agnWj": {
+          "type": "tab",
+          "settings": {
+            "heading": "Best sellers",
+            "product_list": [
+              "light-purple-lawn-3-piece-suit",
+              "beige-dotted-texture-embroidered-lawn-3-piece-suit",
+              "beige-embroidered-3-piece-suit"
+            ]
+          }
+        },
+        "tab_47jnVP": {
+          "type": "tab",
+          "settings": {
+            "heading": "New Arrivals",
+            "product_list": [
+              "lavender-purple-embroidered-lawn-suit-3-piece",
+              "burnt-orange-embroidered-lawn-suit-3-piece"
+            ]
+          }
+        },
+        "tab_iQYJTD": {
+          "type": "tab",
+          "settings": {
+            "heading": "On sale",
+            "product_list": [
+              "maroon-fully-embroidered-lawn-3-piece-suit",
+              "maroon-embroidered-lawn-suit-3-piece"
+            ]
+          }
+        }
+      },
+      "block_order": [
+        "tab_4agnWj",
+        "tab_47jnVP",
+        "tab_iQYJTD"
+      ],
+      "settings": {
+        "label": "",
+        "heading": "Trending Products",
+        "enable_cards_indent": false,
+        "full_width": false,
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "ticker": {
+      "type": "ticker",
+      "settings": {
+        "text": "<p>BUY NOW & GET 5% DISCOUNT</p><p>BUY NOW & GET 5% DISCOUNT</p><p>BUY NOW & GET 5% DISCOUNT</p>",
+        "desktop_movement_speed": 30,
+        "mobile_movement_speed": 35,
+        "section_background": "#FFFAF5",
+        "text_color": "#2c2a28",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "shop_the_look": {
+      "type": "shop-the-look",
+      "blocks": {
+        "product_3rtYiQ": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "point_position_top": 27,
+            "point_position_left": 43
+          }
+        },
+        "product_CiRJjb": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "point_position_top": 89,
+            "point_position_left": 47
+          }
+        },
+        "product_jnQfMD": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "point_position_top": 84,
+            "point_position_left": 64
+          }
+        }
+      },
+      "block_order": [
+        "product_3rtYiQ",
+        "product_CiRJjb",
+        "product_jnQfMD"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Find your best look",
+        "label": "Popular lookbooks",
+        "image_crop": "center",
+        "image_position": "left",
+        "is_lazy": true,
+        "is_point_animated": true,
+        "point_color": "#2c2a28",
+        "point_bg_color": "#f9f5f0",
+        "image_background": "#c4c4c4",
+        "image_border_color": "#e6e6e6",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "events_calendar": {
+      "type": "events-calendar",
+      "blocks": {
+        "event_BTq3MW": {
+          "type": "event",
+          "settings": {
+            "title": "What’s Hot in Summer 2024?",
+            "text": "<p>As the fashion world gears up for the upcoming fall season, designers are unveiling a stunning array of trends that promise to redefine wardrobes worldwide...</p>",
+            "link_text": "Read more",
+            "link_url": "/",
+            "button_text": "Event location",
+            "button_url": "",
+            "event_date": "16",
+            "event_date_month": "July",
+            "event_time": "10:00 am - 05:00 pm"
+          }
+        },
+        "event_FPcEdm": {
+          "type": "event",
+          "settings": {
+            "title": "Spring Fashion Week in Milan",
+            "text": "<p>As the fashion world gears up for the upcoming fall season, designers are unveiling a stunning array of trends that promise to redefine wardrobes worldwide...</p>",
+            "link_text": "Read more",
+            "link_url": "/",
+            "button_text": "Event location",
+            "button_url": "",
+            "event_date": "12",
+            "event_date_month": "Mar",
+            "event_time": "11:00 am - 06:00 pm"
+          }
+        },
+        "event_ycbKRV": {
+          "type": "event",
+          "settings": {
+            "title": "Weekend Summer Lookbook",
+            "text": "<p>As the fashion world gears up for the upcoming fall season, designers are unveiling a stunning array of trends that promise to redefine wardrobes worldwide...</p>",
+            "link_text": "Read more",
+            "link_url": "/",
+            "button_text": "Event location",
+            "button_url": "",
+            "event_date": "12",
+            "event_date_month": "Apr",
+            "event_time": "13:00 pm - 22:00 pm"
+          }
+        },
+        "event_y9J6zX": {
+          "type": "event",
+          "settings": {
+            "title": "Trends 2025",
+            "text": "<p>As the fashion world gears up for the upcoming fall season, designers are unveiling a stunning array of trends that promise to redefine wardrobes worldwide...</p>",
+            "link_text": "Read more",
+            "link_url": "/",
+            "button_text": "Event location",
+            "button_url": "",
+            "event_date": "2",
+            "event_date_month": "May",
+            "event_time": "15:00 pm - 23:00 pm"
+          }
+        }
+      },
+      "block_order": [
+        "event_BTq3MW",
+        "event_FPcEdm",
+        "event_ycbKRV",
+        "event_y9J6zX"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Events",
+        "label": "Visit our popular",
+        "link_text": "View all",
+        "link_url": "",
+        "load_more_text": "Load more",
+        "events_to_show": 4,
+        "show_border": true,
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 100,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "full_width": false,
+        "layout": "one_column",
+        "heading": "Newsletter",
+        "subheading": "",
+        "success_message": "Thanks for subscribing",
+        "text": "<p>Subscribe and follow our news</p>",
+        "image_position": "left",
+        "email_placeholder": "Your email",
+        "button_aria_label": "Submit",
+        "section_background": "F9F5F0",
+        "heading_color": "#000000",
+        "text_color": "#000000",
+        "content_color": "#000000",
+        "input_label_color": "#000000",
+        "input_color": "#000000",
+        "input_border_color": "#000000",
+        "button_circle_text_color": "#000000",
+        "button_circle_background_color": "rgba(0,0,0,0)",
+        "button_circle_border_color": "#f9f5f0",
+        "button_circle_outer_border_color": "#8b8885",
+        "button_circle_text_color_hover": "#2c2a28",
+        "button_circle_background_color_hover": "#ffffff",
+        "button_circle_border_color_hover": "#ffffff",
+        "button_circle_outer_border_color_hover": "#8b8885",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "gallery": {
+      "type": "gallery",
+      "disabled": true,
+      "settings": {
+        "image_aspect_ratio": "square",
+        "image_crop": "center",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000",
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 80,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 40
+      }
+    },
+    "17773954431132754c": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_cards_carousel_X4afgD": {
+          "type": "shopify://apps/judge-me-reviews/blocks/cards_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "show_sample_reviews": true,
+            "reviews_selection": "store_reviews",
+            "products": [],
+            "star_rating": "all",
+            "show_review_media": true,
+            "display_order": "media_first",
+            "no_image_fallback": "review_text_only",
+            "max_reviews": 20,
+            "review_length": "medium",
+            "text_size": "medium",
+            "image_ratio": "1",
+            "reviews_shown": 4,
+            "show_reviewer_name": true,
+            "show_product_name": true,
+            "hide_arrows_mobile": true,
+            "arrows_position": "sides",
+            "max_width": 1100,
+            "corner_styling": "soft",
+            "header_text_color": "#000000",
+            "text_color": "#000000",
+            "card_color": "#f9f9f9",
+            "stars_color": "",
+            "arrows_color": "#000000",
+            "transition_speed": 5,
+            "header_text": "Customers are saying",
+            "show_average_rating": true
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_cards_carousel_X4afgD"
+      ],
+      "settings": {
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "collection_list",
+    "gallery_carousel",
+    "trends_products",
+    "banner",
+    "products_bundle",
+    "cards_grid",
+    "product_banner",
+    "image_with_text",
+    "pricing_table",
+    "product_tabs",
+    "ticker",
+    "shop_the_look",
+    "events_calendar",
+    "newsletter",
+    "gallery",
+    "17773954431132754c"
+  ]
+}

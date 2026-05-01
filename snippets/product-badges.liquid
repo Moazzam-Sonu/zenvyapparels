@@ -1,0 +1,103 @@
+{% comment %}
+------------------------------------------------------------------------------
+  Snippet: Product Badges
+  ---------------------------
+  Require: product.tags
+------------------------------------------------------------------------------
+{% endcomment %}
+
+{% if is_preset %}
+	{% assign tags = 'label__new:primary,label__sale:secondary,label__top' | split: ',' %}
+{% else %}
+	{% assign tags = product.tags %}
+{% endif %}
+
+{%- assign is_sale_label_enabled 		= block.settings.is_sale_label_enabled -%}
+{%- assign color_sale_label 			= block.settings.color_sale_label -%}
+{%- assign color_label_sale_opacity 	= block.settings.color_label_sale_opacity | divided_by: 100.0 -%}
+{%- assign color_sale_label_background 	= block.settings.color_sale_label_background | color_modify: 'alpha', color_label_sale_opacity -%}
+
+{%- capture styles -%}
+	--color-sale-label: {{- color_sale_label -}};
+	--color-sale-label-background: {{- color_sale_label_background -}};
+	--color-label-sale-opacity: {{- color_label_sale_opacity -}};
+{%- endcapture -%}
+
+{% if tags.size > 0 or product.available == false or is_sale_label_enabled %}
+	<ul
+		class="{% if design == 'alternate' %}product-badges-new{% else %}product-badges{% endif %}"
+		style="{{- styles -}}"
+		aria-label="{{- 'products.product.product_labels' | t | escape -}}"
+	>
+		{%- unless product.available or is_preset -%}
+			<li	class="badge badge--sold-out">
+				<span class="visually-hidden">
+					{{- 'products.product.product_label' | t -}}:
+				</span>
+
+				{{- "products.product.sold_out" | t -}}
+			</li>
+		{%- endunless -%}
+
+		{%- if is_sale_label_enabled -%}
+			{%- assign discount_value = product.price | times: 100 | divided_by: product.compare_at_price -%}
+			{%- assign show_sale_percentage_label = false -%}
+
+			{%- if product.variants.size > 1 -%}
+				{%- assign target = product.selected_or_first_available_variant -%}
+			{%- else -%}
+				{%- assign target = product -%}
+			{%- endif -%}
+
+			{%- if target.compare_at_price > target.price and product.available -%}
+				{%- assign show_sale_percentage_label = true -%}
+			{% endif %}
+
+			{% if discount_value < 100 %}
+				<li class="badge badge--sale{% if product.variants.size > 1 %} js-sale-percentage-badge{% endif %}{% unless show_sale_percentage_label %} is-hidden{% endunless %}">
+					<span class="visually-hidden">
+						{{- 'products.product_card.product_label' | t -}}:
+					</span>
+
+					<span data-sale-percentage>
+						-{{ 100 | minus: discount_value | json }}% {{- "products.product.sale" | t | prepend: ' ' -}}
+					</span>
+				</li>
+			{% endif %}
+		{%- endif -%}
+
+		{%- assign tag_index = 1 -%}
+
+		{%- for tag in tags -%}
+			{%- if tag contains 'label__' -%}
+				{%- assign class = 'badge' -%}
+
+				{%- if tag contains ':primary' -%}
+					{%- assign class = class | append: " badge--primary" | strip -%}
+				{%- elsif tag contains ':secondary' -%}
+					{%- assign class = class | append: " badge--secondary" | strip -%}
+				{%- endif -%}
+
+				{%- assign clipped_tag = tag
+					| remove: 'label__'
+					| remove: ':primary'
+					| remove: ':secondary'
+				-%}
+
+				<li	class="{% if design != 'alternate' %}text{% endif %} {{ class }}">
+					<span class="visually-hidden">
+						{{- 'products.product.product_label' | t -}}:
+					</span>
+
+					{{- clipped_tag -}}
+				</li>
+
+				{%- assign tag_index = tag_index | plus: 1 -%}
+
+				{%- if tag_index > 3 -%}
+					{%- break -%}
+				{%- endif -%}
+			{%- endif -%}
+		{%- endfor -%}
+	</ul>
+{% endif %}

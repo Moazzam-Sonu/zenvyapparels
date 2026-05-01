@@ -1,0 +1,289 @@
+{%- liquid
+	assign default_label_text = 'newsletter_popup.label' | t
+	assign default_btn_text = 'newsletter_popup.button_label' | t
+	assign default_success_text = 'newsletter_popup.success' | t
+	assign close_modal = 'general.accessibility.close_modal' | t
+
+	assign is_newsletter_popup_enabled = settings.is_newsletter_popup_enabled
+	assign is_newsletter_popup_show_socials = settings.is_newsletter_popup_show_socials
+	assign newsletter_popup_cookie_time = settings.newsletter_popup_cookie_time
+	assign newsletter_popup_heading = settings.newsletter_popup_heading
+	assign newsletter_popup_text = settings.newsletter_popup_text
+
+	assign newsletter_popup_input_placeholder = settings.newsletter_popup_input_placeholder | default: default_label_text
+	assign newsletter_popup_input_button_submit_text = settings.newsletter_popup_input_button_submit_text | default: default_btn_text
+	assign newsletter_popup_input_button_close_text = settings.newsletter_popup_input_button_close_text
+
+	assign newsletter_popup_desktop_image = settings.newsletter_popup_desktop_image
+	assign newsletter_popup_mobile_image = settings.newsletter_popup_mobile_image | default: newsletter_popup_desktop_image
+	assign is_newsletter_popup_mobile_image_hidden = settings.is_newsletter_popup_mobile_image_hidden
+
+	assign newsletter_popup_container_modifier_desktop = ''
+	assign newsletter_popup_column_content_modifier_desktop = ''
+	assign newsletter_popup_column_image_modifier_desktop = ''
+	assign newsletter_popup_column_image_modifier_mobile = ''
+
+	if newsletter_popup_desktop_image == blank
+		assign newsletter_popup_container_modifier_desktop = 'newsletter-popup-new__container--no-image-desktop'
+		assign newsletter_popup_column_content_modifier_desktop = 'newsletter-popup-new__column--content--full-width'
+		assign newsletter_popup_column_image_modifier_desktop = 'newsletter-popup-new__column--image-desktop-hidden'
+	endif
+
+	if is_newsletter_popup_mobile_image_hidden or newsletter_popup_mobile_image == blank
+		assign newsletter_popup_column_image_modifier_mobile = 'newsletter-popup-new__column--image-mobile-hidden'
+	endif
+
+	assign newsletter_popup_color_background 						= settings.newsletter_popup_color_background
+	assign newsletter_popup_color_heading 							= settings.newsletter_popup_color_heading
+	assign newsletter_popup_color_text 								= settings.newsletter_popup_color_text
+	assign newsletter_popup_color_input_text 						= settings.newsletter_popup_color_input_text
+	assign newsletter_popup_color_input_placeholder 				= settings.newsletter_popup_color_input_placeholder
+	assign newsletter_popup_color_input_border 						= settings.newsletter_popup_color_input_border
+	assign newsletter_popup_color_input_border_focus 				= settings.newsletter_popup_color_input_border_focus
+	assign newsletter_popup_color_support_attention 				= settings.newsletter_popup_color_support_attention
+	assign newsletter_popup_color_support_success 					= settings.newsletter_popup_color_support_success
+	assign newsletter_popup_color_button_close_icon 				= settings.newsletter_popup_color_button_close_icon
+	assign newsletter_popup_color_button_close_text 				= settings.newsletter_popup_color_button_close_text
+	assign newsletter_popup_color_button_text						= settings.newsletter_popup_color_button_text
+	assign newsletter_popup_color_button_background 				= settings.newsletter_popup_color_button_background
+	assign newsletter_popup_color_button_border						= settings.newsletter_popup_color_button_border
+	assign newsletter_popup_color_button_outer_border				= settings.newsletter_popup_color_button_outer_border
+	assign newsletter_popup_color_button_text_hover 				= settings.newsletter_popup_color_button_text_hover
+	assign newsletter_popup_color_button_background_hover 			= settings.newsletter_popup_color_button_background_hover
+	assign newsletter_popup_color_button_border_hover 				= settings.newsletter_popup_color_button_border_hover
+	assign newsletter_popup_color_button_outer_border_hover			= settings.newsletter_popup_color_button_outer_border_hover
+	assign newsletter_popup_color_button_social_icon 				= settings.newsletter_popup_color_button_social_icon
+	assign newsletter_popup_color_button_social_background			= settings.newsletter_popup_color_button_social_background
+	assign newsletter_popup_color_button_social_border				= settings.newsletter_popup_color_button_social_border
+	assign newsletter_popup_color_button_social_icon_hover			= settings.newsletter_popup_color_button_social_icon_hover
+	assign newsletter_popup_color_button_social_background_hover 	= settings.newsletter_popup_color_button_social_background_hover
+	assign newsletter_popup_color_button_social_border_hover 	 	= settings.newsletter_popup_color_button_social_border_hover
+-%}
+
+{%- capture section_styles -%}
+	--color-background: {{- newsletter_popup_color_background -}}; {{-  -}}
+
+	--color-heading: {{- newsletter_popup_color_heading -}}; {{-  -}}
+	--color-text: {{- newsletter_popup_color_text -}}; {{-  -}}
+
+	--color-input-text: {{- newsletter_popup_color_input_text -}}; {{-  -}}
+	--color-input-placeholder: {{- newsletter_popup_color_input_placeholder -}}; {{-  -}}
+	--color-input-border: {{- newsletter_popup_color_input_border -}}; {{-  -}}
+	--color-input-border-focus: {{- newsletter_popup_color_input_border_focus -}}; {{-  -}}
+
+	--color-attention: {{- newsletter_popup_color_support_attention -}}; {{-  -}}
+	--color-success: {{- newsletter_popup_color_support_success -}}; {{-  -}}
+
+	--color-button-close-icon: {{- newsletter_popup_color_button_close_icon -}}; {{-  -}}
+
+	--color-button-close-text: {{- newsletter_popup_color_button_close_text -}}; {{-  -}}
+
+	--color-button-text: {{- newsletter_popup_color_button_text -}}; {{-  -}}
+	--color-button-background: {{- newsletter_popup_color_button_background -}}; {{-  -}}
+	--color-button-border: {{- newsletter_popup_color_button_border -}}; {{-  -}}
+	--color-button-outer-border: {{- newsletter_popup_color_button_outer_border -}}; {{-  -}}
+	--color-button-text-hover: {{- newsletter_popup_color_button_text_hover -}}; {{-  -}}
+	--color-button-background-hover: {{- newsletter_popup_color_button_background_hover -}}; {{-  -}}
+	--color-button-border-hover: {{- newsletter_popup_color_button_border_hover -}}; {{-  -}}
+	--color-button-outer-border-hover: {{- newsletter_popup_color_button_outer_border_hover -}}; {{-  -}}
+
+	--color-button-social-icon: {{- newsletter_popup_color_button_social_icon -}}; {{-  -}}
+	--color-button-social-background: {{- newsletter_popup_color_button_social_background -}}; {{-  -}}
+	--color-button-social-border: {{- newsletter_popup_color_button_social_border -}}; {{-  -}}
+	--color-button-social-icon-hover: {{- newsletter_popup_color_button_social_icon_hover -}}; {{-  -}}
+	--color-button-social-background-hover: {{- newsletter_popup_color_button_social_background_hover -}}; {{-  -}}
+	--color-button-social-border-color: {{- newsletter_popup_color_button_social_border_hover -}}; {{-  -}}
+{%- endcapture -%}
+
+{% if newsletter_popup_input_placeholder != blank and newsletter_popup_input_button_submit_text != blank and default_success_text != blank %}
+	{{ 'newsletter-popup-new.build.css' | asset_url | stylesheet_tag }}
+	<script src="{{- 'section-newsletter-popup.build.min.js' | asset_url -}}" defer></script>
+
+	<div
+		class="newsletter-popup-new"
+		id="NewsletterPopup"
+		data-cookie-time="{{ newsletter_popup_cookie_time }}"
+		role="dialog"
+		aria-labelledby="NewsletterPopupTitle"
+		style="{{ section_styles }}"
+	>
+		<div class="newsletter-popup-new__container {{ newsletter_popup_container_modifier_desktop }}">
+			<div
+				class="
+					newsletter-popup-new__column
+					newsletter-popup-new__column--image
+					{{ newsletter_popup_column_image_modifier_desktop }}
+					{{ newsletter_popup_column_image_modifier_mobile }}
+				"
+			>
+				<div class="newsletter-popup-new__image-wrapper">
+					{% if newsletter_popup_desktop_image != blank %}
+						{%- capture img_focal -%}
+							--img-desktop-pos: {{ newsletter_popup_desktop_image.presentation.focal_point }}; --img-mob-pos: {{ newsletter_popup_mobile_image.presentation.focal_point }};
+						{%- endcapture -%}
+					{% endif %}
+
+					<picture class="lazy">
+						<source
+							data-srcset="{{ newsletter_popup_mobile_image | img_url: '320x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '640x' }} 2x"
+							srcset="{{ newsletter_popup_mobile_image | img_url: '10x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '10x' }} 2x"
+							media="(max-width: 360px)"
+						/>
+
+						<source
+							data-srcset="{{ newsletter_popup_mobile_image | img_url: '340x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '680x' }} 2x"
+							srcset="{{ newsletter_popup_mobile_image | img_url: '10x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '10x' }} 2x"
+							media="(max-width: 380px)"
+						/>
+
+						<source
+							data-srcset="{{ newsletter_popup_mobile_image | img_url: '440x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '480x' }} 2x"
+							srcset="{{ newsletter_popup_mobile_image | img_url: '10x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '10x' }} 2x"
+							media="(max-width: 480px)"
+						/>
+
+						<source
+							data-srcset="{{ newsletter_popup_mobile_image | img_url: '480x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '960x' }} 2x"
+							srcset="{{ newsletter_popup_mobile_image | img_url: '10x' }} 1x, {{ newsletter_popup_mobile_image | img_url: '10x' }} 2x"
+							media="(max-width: 767px)"
+						/>
+
+						<img
+							class="newsletter-popup-new__image"
+							srcset="{{- newsletter_popup_desktop_image | img_url: "10x" -}}"
+							data-srcset="{{ newsletter_popup_desktop_image | img_url: "480x" }} 1x, {{ newsletter_popup_desktop_image | img_url: "960x" }} 2x"
+							src="{{- newsletter_popup_desktop_image | img_url: "10x" -}}"
+							data-src="{{- newsletter_popup_desktop_image | img_url: main_image_size -}}"
+							alt="{{- newsletter_popup_desktop_image.alt -}}"
+							width="480"
+							height="460"
+							style="{{ img_focal }}"
+						/>
+					</picture>
+				</div>
+			</div>
+
+			<div
+				class="newsletter-popup-new__column newsletter-popup-new__column--content {{ newsletter_popup_column_content_modifier_desktop }}">
+				<div class="newsletter-popup-new__content">
+					{% if newsletter_popup_heading != blank %}
+						<h2 class="newsletter-popup-new__heading h4" id="NewsletterPopupTitle">
+							{{- newsletter_popup_heading -}}
+						</h2>
+					{% endif %}
+
+					{% if newsletter_popup_text != blank %}
+						<p class="newsletter-popup-new__text text">
+							{{- newsletter_popup_text -}}
+						</p>
+					{% endif %}
+
+					{% form 'customer', class: 'newsletter-popup-form-new', id: 'newsletter-popup-contact-form' %}
+
+						{% assign form_success_status_class = "" %}
+						{% if form.posted_successfully? %}
+							{% assign form_success_status_class = "posted" %}
+						{% endif %}
+
+						<input type="hidden" name="contact[tags]" value="newsletter"/>
+
+						<div class="input-wrapper newsletter-popup-form-new__field">
+							<input
+								id="newsletter-popup-contact-form-input"
+								type="email"
+								name="contact[email]"
+								class="input newsletter-popup-form-new__input {{ form_success_status_class }} js-newsletter-popup-input"
+								value="{{- form.email -}}"
+								aria-required="true"
+								autocapitalize="off"
+								autocomplete="email"
+								{% if form.errors %}
+									aria-invalid="true"
+									aria-describedby="newsletter-popup-contact-form-error"
+								{% elsif form.posted_successfully? %}
+									aria-describedby="newsletter-popup-contact-form-success"
+								{% endif %}
+								placeholder="{{- newsletter_popup_input_placeholder -}}"
+								required
+							/>
+
+							<label class="input-label newsletter-popup-form-new__input-label" for="newsletter-popup-contact-form-input">
+								{{- newsletter_popup_input_placeholder -}}
+							</label>
+
+							{% if form.errors %}
+								<small class="newsletter-popup-form-new__message newsletter-popup-form-new__message--error"
+									   id="newsletter-popup-contact-form-error">
+									{% render 'icons-small', icon: 'close' %}
+
+									{{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}
+								</small>
+							{% endif %}
+
+							{% if form.posted_successfully? %}
+								<h3
+									class="newsletter-popup-form-new__message newsletter-popup-form-new__message--success text"
+									id="newsletter-popup-contact-form-success"
+									tabindex="-1"
+								>
+									{% render 'icons-small', icon: 'check' %}
+
+									{{- success_message | default: default_success_text -}}
+								</h3>
+							{% endif %}
+
+							<div class="newsletter-popup-form-new__actions">
+								<button
+									type="submit"
+									class="button-circle newsletter-popup-form-new__button"
+									name="commit"
+								>
+								<span class="button__text">
+									{{- newsletter_popup_input_button_submit_text -}}
+								</span>
+
+									<span class="button-new__icon-container">
+									<span class="button-new__icon-wrapper">
+										{% render "icons-new", icon: "wave", section_id: 'asdasdsa' %}
+									</span>
+								</span>
+								</button>
+
+								{% if newsletter_popup_input_button_close_text != blank %}
+									<button
+										type="button"
+										class="button-link-new newsletter-popup-new__close-button"
+										data-target="NewsletterPopup"
+										data-js-toggle="NewsletterPopupToggle"
+										aria-label="{{- newsletter_popup_input_button_close_text | escape -}}({{ close_modal | escape }})"
+									>
+										{{- newsletter_popup_input_button_close_text -}}
+
+										<span class="button-link-new__icon-wrapper">
+											<span class="button-link-new__icon">
+												{% render 'icons-new', icon: 'arrow-right' %}
+											</span>
+										</span>
+									</button>
+								{% endif %}
+							</div>
+						</div>
+					{% endform %}
+
+					{% if is_newsletter_popup_show_socials %}
+						{%- render "social-links" -%}
+					{% endif %}
+				</div>
+			</div>
+
+			<button type="button"
+					class="newsletter-popup-new__close-icon-button"
+					aria-label="{{- close_modal | escape -}}"
+					data-target="NewsletterPopup"
+					data-js-toggle="NewsletterPopupToggle"
+			>
+				{% render 'icons-small', icon: 'close' %}
+			</button>
+		</div>
+	</div>
+{% endif %}

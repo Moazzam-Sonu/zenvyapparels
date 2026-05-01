@@ -1,0 +1,82 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "heading": "",
+            "text_content": "<p>Your ultimate destination for trendy and affordable fashion online. Discover the latest styles in clothing, shoes, and accessories curated for every occasion and season.</p>",
+            "show_media_links": true
+          }
+        },
+        "menu": {
+          "type": "menu",
+          "settings": {
+            "menu_heading": "Policies",
+            "menu": "policies"
+          }
+        },
+        "menu_qRbiKh": {
+          "type": "menu",
+          "settings": {
+            "menu_heading": "Shop",
+            "menu": "footer"
+          }
+        },
+        "menu_k3njgz": {
+          "type": "menu",
+          "settings": {
+            "menu_heading": "Inquiry",
+            "menu": "inquiry"
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "menu",
+        "menu_qRbiKh",
+        "menu_k3njgz"
+      ],
+      "settings": {
+        "logo_image": "shopify://shop_images/K_White.png",
+        "logo_image_width": 140,
+        "show_top_border": true,
+        "copyright_text": "Copyright © %date%.",
+        "show_back_to_top_button": true,
+        "is_show_country_selector": true,
+        "is_show_language_selector": true,
+        "is_show_payment_methods": true,
+        "enable_follow_on_shop": true,
+        "section_background": "#1b1b1b",
+        "border_top_color": "#e6e6e6",
+        "menu_headings_color": "#8d8d8d",
+        "text_color": "#ffffff",
+        "copyright_text_color": "#8d8d8d",
+        "link_color": "#ffffff",
+        "link_hover_color": "#dddddd",
+        "button_icon_color_social": "#ffffff",
+        "button_background_color_social": "rgba(0,0,0,0)",
+        "button_border_color_social": "#ffffff",
+        "button_icon_color_social_hover": "#000000",
+        "button_background_color_social_hover": "#ffffff",
+        "button_border_color_social_hover": "#000000"
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
