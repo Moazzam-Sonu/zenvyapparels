@@ -49,19 +49,6 @@
 		{%- assign show_custom_drawer_1 = true -%}
 	{% endif %}
 
-	{%- capture description -%}
-		{% assign toggle_id = 'descriptionDrawer-' | append: section.id %}
-		{% assign product_description = product.description | replace: '<img', '<img loading="lazy"'%}
-
-		{%- include 'product-form-drawer',
-			title: description_drawer_title,
-			content: product_description,
-			toggle_id: toggle_id,
-			class_container: 'product-description-drawer',
-			class_body: 'rte-product-drawer rte-product-drawer--description'
-		-%}
-	{%- endcapture -%}
-
 	{%- capture shipping_and_returns -%}
 		{% assign toggle_id = 'shippingAndReturnsDrawer-' | append: section.id %}
 
@@ -87,9 +74,7 @@
 	{% endcapture %}
 
 	{%- if show_description or show_shipping_and_returns or show_custom_drawer_1 -%}
-		{%- if show_description -%}
-			{{- description -}}
-		{%- endif -%}
+		{%- comment -%} Description drawer intentionally hidden. Description is now inline in product-drawers snippet. {%- endcomment -%}
 
 		{%- if show_shipping_and_returns -%}
 			{{- shipping_and_returns -}}

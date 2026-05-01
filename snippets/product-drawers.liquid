@@ -57,16 +57,19 @@
 {% endif %}
 
 {% capture description %}
-	<div class="product-drawers__item">
-		<button
-			type="button"
-			class="product-drawers__item-toggle {% if design == 'alternate' %}button-link-new{% endif %}"
-			data-target="descriptionDrawer-{{- section.id -}}"
-			data-js-toggle="descriptionDrawer-{{- section.id -}}"
-		>
-			{{- description_toggle_text -}}
-			{{- icon_arrow -}}
-		</button>
+	{% assign product_description = product.description | replace: '<img', '<img loading="lazy"' %}
+	<div class="product-drawers__item product-drawers__item--description-inline">
+		<details class="product-drawers__details" open>
+			<summary class="product-drawers__item-toggle {% if design == 'alternate' %}button-link-new{% endif %}">
+				{{- description_toggle_text -}}
+				{{- icon_arrow -}}
+			</summary>
+			<div class="product-drawers__item-content">
+				<div class="product-drawers__item-content-inner {% if design == 'alternate' %}rte-new{% else %}rte{% endif %}">
+					{{- product_description -}}
+				</div>
+			</div>
+		</details>
 	</div>
 {% endcapture %}
 

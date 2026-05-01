@@ -1352,6 +1352,39 @@ html.no-js .product-variants {
 .product-drawers__item-toggle:focus-visible {
 	outline: 2px solid var(--color-text-primary);
 }
+
+.product-drawers__details > summary {
+	list-style: none;
+}
+
+.product-drawers__details > summary::-webkit-details-marker {
+	display: none;
+}
+
+.product-drawers__item-content {
+	display: grid;
+	grid-template-rows: 0fr;
+	transition: grid-template-rows .28s ease, opacity .28s ease;
+	opacity: 0;
+}
+
+.product-drawers__item-content-inner {
+	overflow: hidden;
+	padding: 0 0 16px;
+}
+
+.product-drawers__item-toggle .icon {
+	transition: transform .28s ease;
+}
+
+.product-drawers__details[open] .product-drawers__item-content {
+	grid-template-rows: 1fr;
+	opacity: 1;
+}
+
+.product-drawers__details[open] .icon {
+	transform: rotate(90deg);
+}
 .product-form-drawer {
 	max-width: 50%;
 }
