@@ -13,8 +13,9 @@
 
 		function init() {
 			const gallerySlider = new Swiper(gallery, {
-				slidesPerView: "auto",
-				centeredSlides: isStandardLayout,
+				slidesPerView: 2,
+				spaceBetween: 12,
+				centeredSlides: false,
 				loop: isStandardLayout,
 				autoplay: autoplaySpeed
 					? {
@@ -33,6 +34,8 @@
 				},
 				breakpoints: {
 					1200: {
+						slidesPerView: "auto",
+						centeredSlides: isStandardLayout,
 						autoplay: autoplaySpeed
 							? {
 									delay: autoplaySpeed,

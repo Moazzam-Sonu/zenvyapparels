@@ -38,7 +38,7 @@ html.no-js .collection-list .collection-list__slider {
 	align-items: unset;
 }
 .collection-list .collection-list__col {
-	width: 100%;
+	width: 50%;
 	padding-bottom: 0;
 	padding-left: 20px;
 	padding-right: 20px;

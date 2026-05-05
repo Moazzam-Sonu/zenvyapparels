@@ -10,8 +10,8 @@
 
 		const sliderOptions = {
 			grabCursor: true,
-			slidesPerView: 1,
-			centeredSlides: true
+			slidesPerView: 2,
+			spaceBetween: 12
 		};
 
 		async function init(sectionId) {

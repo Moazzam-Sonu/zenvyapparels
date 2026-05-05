@@ -35,7 +35,7 @@
         {%- assign section_background = settings.color_background -%}
     {%- endif -%}
 
-	{%- capture section_styles -%}
+{%- capture section_styles -%}
         --border-top-color: {{- border_top_color -}}; {{-  -}}
         --logo-image-width: {{ logo_image_width }}px;
         --section-background: {{ section_background }};
@@ -51,6 +51,53 @@
         --button-background-color-social-hover: {{ button_background_color_social_hover }};
         --button-border-color-social-hover: {{ button_border_color_social_hover }};
     {%- endcapture -%}
+
+{%- capture mobile_footer_navigation -%}
+    <div class="footer__mobile-navigation accordion js-accordion-container">
+        {%- for block in section.blocks -%}
+            {%- if block.type == 'menu' -%}
+                {%- assign menu = block.settings.menu -%}
+                {%- assign menu_heading = block.settings.menu_heading -%}
+
+                {%- if menu != blank -%}
+                    <div class="footer__navigation-item accordion__item js-accordion-item">
+                        {%- if menu_heading == blank -%}
+                            {%- assign menu_heading = linklists[menu].title -%}
+                        {%- endif -%}
+
+                        <h2 class="h2 footer__navigation-heading">
+                            <button
+                                class="accordion__control js-accordion-control"
+                                aria-controls="{{ linklists[menu].title | handleize | escape }}"
+                                aria-label="{{ menu_heading }}"
+                                aria-expanded="false"
+                            >
+                                {{ menu_heading }}
+                                {% render 'icons-small', icon: 'arrow-down' %}
+                            </button>
+                        </h2>
+
+                        <div
+                            id="{{ linklists[menu].title | handleize | escape }}"
+                            class="footer__navigation-list-wrapper accordion__content accordion__content--animate js-accordion-content"
+                            role="region"
+                        >
+                            <ul class="footer__navigation-list js-accordion-inner">
+                                {%- for link in linklists[menu].links -%}
+                                    <li class="footer__navigation-list-item">
+                                        <a href="{{ link.url }}" class="footer__navigation-list-link">
+                                            {{ link.title }}
+                                        </a>
+                                    </li>
+                                {%- endfor -%}
+                            </ul>
+                        </div>
+                    </div>
+                {%- endif -%}
+            {%- endif -%}
+        {%- endfor -%}
+    </div>
+{%- endcapture -%}
 
 <footer class="footer-new {% if show_top_border %} footer--border-top{% endif %}{% if settings.enable_sepia %} footer--sepia-background{% endif %}" style="{{ section_styles }}">
     <div class="footer__container">
@@ -162,6 +209,8 @@
                     {%- endif -%}
                 {% endif %}
             {%- endfor -%}
+
+            {{ mobile_footer_navigation }}
         </div>
     </div>
 
@@ -181,7 +230,7 @@
 
     <div class="footer__container footer__bottom-content">
         <p class=" footer__copyright">
-            {{ copyright_text | replace: "%date%", current_year }} {{ powered_by_link }}
+            Powered by zenvy
         </p>
 
         {%- if shop.enabled_payment_types and is_show_payment_methods == true -%}

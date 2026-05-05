@@ -30,28 +30,6 @@
           "disabled": true,
           "settings": {}
         },
-        "sku_reviews": {
-          "type": "sku_reviews",
-          "settings": {
-            "show_sku": true,
-            "sku_text": "Art: %SKU%"
-          }
-        },
-        "inventory_status": {
-          "type": "inventory_status",
-          "settings": {
-            "inv_low_stock_text": "Low stock",
-            "inv_high_stock_text": "In stock, ready to ship",
-            "low_stock_threshold": 10,
-            "show_inventory_quantity": true,
-            "text_color": "#2c2a28",
-            "low_stock_color": "#f5b231",
-            "high_stock_color": "#81b154",
-            "show_background": true,
-            "background_color": "#ede9e2",
-            "background_opacity": 35
-          }
-        },
         "options": {
           "type": "options",
           "settings": {
@@ -115,20 +93,6 @@
           "type": "gift_wrap_product",
           "settings": {}
         },
-        "ask_question": {
-          "type": "ask_question",
-          "settings": {
-            "button_label": "Ask a question",
-            "heading": "Have a question?",
-            "email_placeholder": "Email*",
-            "name_placeholder": "Name*",
-            "phone_placeholder": "Phone",
-            "product_url": "Reference URL*",
-            "message_placeholder": "Write message*",
-            "success_message": "Email has been successfully sent",
-            "submit_button_label": "Submit"
-          }
-        },
         "pickup_availability": {
           "type": "pickup_availability",
           "settings": {}
@@ -157,8 +121,6 @@
         "badges",
         "title",
         "description",
-        "sku_reviews",
-        "inventory_status",
         "options",
         "countdown_timer",
         "quantity",
@@ -167,7 +129,6 @@
         "add_to_cart",
         "product_combination",
         "gift_wrap_product",
-        "ask_question",
         "pickup_availability",
         "drawers",
         "complementary"
@@ -185,7 +146,7 @@
         "is_enable_media_scroller": false,
         "show_taxes_included": true,
         "show_pay_installments": true,
-        "show_share_buttons": true,
+        "show_share_buttons": false,
         "show_sticky_add_to_cart": false,
         "border_color": "#e6e6e6",
         "ui_button_color": "#000000",
@@ -276,6 +237,30 @@
         "offset_bottom_mobile": 40
       }
     },
+    "1777975096a88d1d17": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_pmNh6m": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_pmNh6m"
+      ],
+      "settings": {
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
     "product-recommendations": {
       "type": "product-recommendations",
       "settings": {
@@ -295,12 +280,24 @@
         "offset_top_mobile": 0,
         "offset_bottom_mobile": 40
       }
+    },
+    "1777975058facc695b": {
+      "type": "apps",
+      "settings": {
+        "full_width": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
     }
   },
   "order": [
     "product-template",
     "reviews",
     "images-row",
-    "product-recommendations"
+    "1777975096a88d1d17",
+    "product-recommendations",
+    "1777975058facc695b"
   ]
 }

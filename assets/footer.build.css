@@ -1,5 +1,5 @@
 .footer {
-	padding: 80px 0 58px 0;
+	padding: 12px 0;
 	background-color: var(--section-background);
 	font-family: var(--base-font-family);
 }
@@ -207,7 +207,7 @@
 }
 @media (max-width: 1199.98px) {
 	.footer {
-		padding: 56px 0 42px 0;
+		padding: 12px 0;
 	}
 	.footer .footer__container {
 		padding: 0 24px;
@@ -248,7 +248,7 @@
 }
 @media (max-width: 767.98px) {
 	.footer {
-		padding: 40px 0;
+		padding: 12px 0;
 	}
 	.footer .footer__container {
 		padding: 0 20px;
